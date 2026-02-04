@@ -1,0 +1,16 @@
+≈# Python
+__pycache__/
+*.pyc
+.env
+venv/
+.DS_Store
+
+# Models / Data
+*.csv
+*.h5
+*.pt
+*.pth
+
+# Notebooks
+.ipynb_checkpoints/
+

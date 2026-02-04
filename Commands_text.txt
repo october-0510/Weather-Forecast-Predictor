@@ -1,0 +1,9 @@
+Phoenix Commands:    /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -m pip install openai
+ python3 -m pip install arize-phoenix  phoenix serve   Phoenix Traces link  http://localhost:6006
+
+  Jupyter Run Commands:  /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -m ensurepip --upgrade
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -m pip install --upgrade pip
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -m pip install git+https://github.com/huggingface/smolagents.git
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -m pip install tiktoken pillow python-dotenv duckduckgo-search
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -m pip install "smolagents[litellm]"
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -m notebook
